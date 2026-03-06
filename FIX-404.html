@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fix GitHub Pages 404</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: #eee;
+      min-height: 100vh;
+      padding: 2rem;
+      max-width: 520px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+    h1 { font-size: 1.4rem; color: #e94560; margin-bottom: 1rem; }
+    h2 { font-size: 1rem; color: #ccc; margin: 1.5rem 0 0.5rem; }
+    p, li { color: #b0b0b0; margin-bottom: 0.5rem; }
+    ol, ul { margin-left: 1.2rem; padding-left: 0.5rem; }
+    a { color: #e94560; }
+    .box {
+      background: #0f0f1a;
+      padding: 1rem;
+      border-radius: 8px;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+    }
+    .tip { border-left: 4px solid #e94560; padding-left: 1rem; margin: 1rem 0; }
+  </style>
+</head>
+<body>
+  <h1>Fix “There isn’t a GitHub Pages site here” (404)</h1>
+  <p>Do these in order:</p>
+
+  <h2>1. Check the branch name</h2>
+  <ul>
+    <li>Open your repo on GitHub → <strong>Settings</strong> → <strong>Pages</strong>.</li>
+    <li>Under <strong>Build and deployment</strong>, set <strong>Source</strong> to <strong>Deploy from a branch</strong>.</li>
+    <li>In <strong>Branch</strong>, choose the branch where you uploaded your files. Try <strong>main</strong> first. If you don’t see “main”, try <strong>master</strong>.</li>
+    <li>Folder must be <strong>/ (root)</strong>. Click <strong>Save</strong>.</li>
+  </ul>
+
+  <h2>2. Make sure index.html is in the root</h2>
+  <p>On your repo’s main page you should see <code>index.html</code> in the file list (not inside another folder).</p>
+  <div class="tip">
+    <strong>If index.html is inside a folder</strong> (e.g. “araceli”): GitHub Pages only uses the root. You need to move the files: open each file on GitHub → edit (pencil) → cut the content, then go to the repo root, “Add file” → “Create new file”, name it <code>index.html</code>, paste, and commit. Or delete the repo and re-upload by dragging the <strong>files</strong> (not the folder) so they end up in the root.
+  </div>
+
+  <h2>3. Re-upload the right way (easiest fix)</h2>
+  <ol>
+    <li>On GitHub, open your repo and go to the <strong>root</strong> (click the repo name at the top).</li>
+    <li>Click <strong>Add file</strong> → <strong>Upload files</strong>.</li>
+    <li>Drag <strong>each file</strong> from your araceli folder (<code>index.html</code>, <code>README.md</code>, <code>aracelidagami1.html</code>, etc.) so they sit in the root. Do <strong>not</strong> drag the whole folder—only the files inside it.</li>
+    <li>Commit changes. Wait 1–2 minutes, then open your Pages link again.</li>
+  </ol>
+
+  <h2>4. Wait and hard-refresh</h2>
+  <p>After changing Settings or uploading, wait 1–2 minutes. Then open your site link and do a hard refresh: <strong>Ctrl+Shift+R</strong> (Windows) or <strong>Cmd+Shift+R</strong> (Mac).</p>
+
+  <div class="box">
+    <strong>Your link should look like:</strong><br>
+    https://YOUR-USERNAME.github.io/araceli<br>
+    (Use your real GitHub username and repo name.)
+  </div>
+</body>
+</html>

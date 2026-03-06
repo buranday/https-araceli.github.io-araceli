@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get your link on GitHub</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: #eee;
+      min-height: 100vh;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      text-align: center;
+    }
+    h1 {
+      font-size: 1.5rem;
+      color: #e94560;
+      margin-bottom: 0.5rem;
+    }
+    p { color: #b0b0b0; max-width: 420px; line-height: 1.5; }
+    .step { font-size: 0.9rem; color: #888; margin-top: 0.5rem; }
+    a.get-link {
+      display: inline-block;
+      background: #24292e;
+      color: white;
+      text-decoration: none;
+      padding: 1rem 2rem;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-top: 1rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+    a.get-link:hover { background: #444; }
+    .copy-box {
+      background: #0f0f1a;
+      padding: 1rem 1.5rem;
+      border-radius: 8px;
+      margin-top: 1rem;
+      word-break: break-all;
+      font-size: 0.9rem;
+    }
+    ol { text-align: left; max-width: 400px; color: #b0b0b0; line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <h1>Get your link on GitHub</h1>
+  <p>Put this project on GitHub and turn on Pages. Your link will be:</p>
+  <div class="copy-box">https://YOUR-USERNAME.github.io/araceli</div>
+  <p class="step">Steps:</p>
+  <ol>
+    <li>Go to <a href="https://github.com/new" target="_blank" rel="noopener" style="color:#e94560">github.com/new</a></li>
+    <li>Repository name: <strong>araceli</strong> (or any name you like)</li>
+    <li>Choose Public, then click <strong>Create repository</strong></li>
+    <li>On the new repo page, click <strong>uploading an existing file</strong></li>
+    <li>Drag all files from your <strong>araceli</strong> folder (index.html, README.md, etc.) into the box, then <strong>Commit changes</strong></li>
+    <li>Go to <strong>Settings</strong> → <strong>Pages</strong> → Source: <strong>Deploy from a branch</strong> → Branch: <strong>main</strong> → Save</li>
+    <li>Wait 1–2 minutes. Your link: <strong>https://YOUR-USERNAME.github.io/araceli</strong></li>
+  </ol>
+  <a class="get-link" href="https://github.com/new?name=araceli" target="_blank" rel="noopener">Create repo on GitHub →</a>
+</body>
+</html>

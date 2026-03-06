@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Picture & Video</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #1a1a2e;
+      color: #eee;
+      min-height: 100vh;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+    }
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #e94560;
+    }
+    .media-box {
+      background: #16213e;
+      border-radius: 12px;
+      overflow: hidden;
+      max-width: 90vw;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    }
+    .media-box img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    .media-box video {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    .label {
+      font-size: 0.85rem;
+      color: #a0a0a0;
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Picture & Video</h1>
+
+  <div>
+    <div class="label">Picture</div>
+    <div class="media-box">
+      <img id="pic" src="picture.jpg" alt="Picture">
+    </div>
+  </div>
+
+  <div>
+    <div class="label">Video</div>
+    <div class="media-box">
+      <video id="vid" src="video.mp4" controls playsinline></video>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      var params = new URLSearchParams(location.search);
+      var imgSrc = params.get('img') || 'picture.jpg';
+      var vidSrc = params.get('vid') || 'video.mp4';
+      document.getElementById('pic').src = imgSrc;
+      document.getElementById('vid').src = vidSrc;
+    })();
+    document.querySelector('img').onerror = function() {
+      this.alt = 'Picture could not load. Add a file named picture.jpg (or use ?img=yourfile.jpg in the URL).';
+    };
+  </script>
+</body>
+</html>
